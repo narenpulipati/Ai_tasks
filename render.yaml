@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: careerconnect-ai-agent
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: HEADLESS
+        value: "true"
